@@ -1,0 +1,30 @@
+# R & Python temp/cache files
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# Data, models, and generated outputs (not included in public repo)
+raw/
+clean/
+data/
+models/
+model/
+plot/
+table/
+output/
+*.csv
+*.dta
+*.rds
+*.rda
+*.pdf
+*.png
+*.jpg
+*.zip
+*.local.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
